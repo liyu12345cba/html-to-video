@@ -1,0 +1,15 @@
+{
+  "name": "html-to-video",
+  "version": "1.0.0",
+  "description": "将 HTML 动画录制为 MP4 视频",
+  "main": "capture.js",
+  "scripts": {
+    "start": "node capture.js"
+  },
+  "keywords": ["html", "video", "puppeteer", "ffmpeg"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
